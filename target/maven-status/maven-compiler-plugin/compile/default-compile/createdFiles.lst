@@ -1,0 +1,7 @@
+com\exemple\Commentsaffichage.class
+com\exemple\EntrerLien.class
+com\exemple\CommentReddit.class
+com\exemple\ExceptionReddit.class
+com\exemple\LienExtraction.class
+com\exemple\CommentExtractor.class
+com\exemple\Statistiques.class
